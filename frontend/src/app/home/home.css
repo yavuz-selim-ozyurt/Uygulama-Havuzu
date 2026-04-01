@@ -1,0 +1,62 @@
+/* Sayfa container */
+.wrap {
+  padding: 60px 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Büyük başlık */
+.main-title {
+  font-size: 84px;           /* 3 kat büyütüldü */
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 60px;
+  color: #111827;
+  text-transform: uppercase; /* TAMAMEN büyük harf */
+}
+
+/* 2x2 grid düzeni */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+/* Kartlar (buton gibi) */
+.card {
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 80px 40px;        /* daha geniş buton hissi */
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s;
+  width: 100%;
+  max-width: 480px;          /* 3 kat büyütüldü */
+  text-align: center;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.1);
+}
+
+/* İkon */
+.icon {
+  font-size: 120px;          /* 3 kat büyütüldü */
+  margin-bottom: 24px;
+}
+
+/* Başlık */
+h3 {
+  margin: 16px 0;
+  font-size: 42px;           /* 3 kat büyütüldü */
+  font-weight: 700;
+}
+
+/* Açıklama */
+p {
+  color: #6b7280;
+  margin: 0;
+  font-size: 24px;           /* 3 kat büyütüldü */
+}

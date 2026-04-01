@@ -1,0 +1,92 @@
+/* Tüm sayfayı ortala */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;           
+  background: #f0f2f5;     
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Kart görünümü */
+.quotes-container {
+  background: #ffffff;
+  padding: 80px 70px; /* 40x35 → 80x70 */
+  border-radius: 40px; /* 20 → 40 */
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.18); /* 0 10 28 → 0 20 56 */
+  text-align: center;
+  width: 1200px; /* 600 → 1200 */
+  max-width: 95%;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Buton */
+.quotes-container button {
+  padding: 28px 48px; /* 14x24 → 28x48 */
+  background: #0b74de;
+  color: #fff;
+  border: none;
+  border-radius: 20px; /* 10 → 20 */
+  font-size: 34px; /* 17 → 34 */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quotes-container button:hover {
+  background: #095bb2;
+  transform: translateY(-4px); /* -2px → -4px */
+}
+
+/* Alıntı kutusu */
+.quote-card {
+  margin-top: 50px; /* 25 → 50 */
+  padding: 50px; /* 25 → 50 */
+  border-left: 10px solid #0b74de; /* 5 → 10 */
+  background: #f9fafb;
+  border-radius: 20px; /* 10 → 20 */
+  font-style: italic;
+  color: #222;
+  box-shadow: inset 0 4px 12px rgba(0,0,0,0.07); /* 0 2 6 → 0 4 12 */
+}
+
+/* Alıntı metni */
+.quote-card p {
+  font-size: 48px; /* 24 → 48 */
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Yazar */
+.quote-card small {
+  display: block;
+  margin-top: 30px; /* 15 → 30 */
+  font-size: 36px; /* 18 → 36 */
+  font-weight: 600;
+  color: #444;
+}
+
+/* Twitter butonu */
+.twitter-share-btn {
+  display: inline-block;
+  margin-top: 36px; /* 18 → 36 */
+  padding: 20px 32px; /* 10x16 → 20x32 */
+  background: #1DA1F2;
+  color: white;
+  border-radius: 16px; /* 8 → 16 */
+  text-decoration: none;
+  font-size: 30px; /* 15 → 30 */
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.twitter-share-btn:hover {
+  background: #0c85d0;
+}
+
+/* Animasyon */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

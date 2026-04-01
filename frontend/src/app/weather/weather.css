@@ -1,0 +1,90 @@
+/* Genel container */
+.weather-container {
+  display: flex;
+  flex-direction: column; /* üst üste */
+  align-items: center;
+  min-height: 100vh;
+  background: #1e3a8a;
+  color: #fff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  padding: 30px; /* 20 → 30 */
+}
+
+/* Arama kutusu */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 60px 0; /* 20/40 → 30/60 */
+  width: 100%;
+}
+.search-box input {
+  flex: 1;
+  max-width: 480px; /* 320 → 480 */
+  padding: 18px; /* 12 → 18 */
+  border: none;
+  border-radius: 12px 0 0 12px; /* 8 → 12 */
+  outline: none;
+  font-size: 24px; /* 16 → 24 */
+}
+.search-box button {
+  padding: 18px 30px; /* 12/20 → 18/30 */
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 0 12px 12px 0; /* 8 → 12 */
+  cursor: pointer;
+  font-size: 24px; /* 16 → 24 */
+}
+
+/* Büyük kart (aranan şehir) */
+.big-card {
+  background: #1e40af;
+  padding: 75px; /* 50 → 75 */
+  border-radius: 27px; /* 18 → 27 */
+  text-align: center;
+  width: 95%;
+  max-width: 825px; /* 550 → 825 */
+  margin-bottom: 75px; /* 50 → 75 */
+  box-shadow: 0 12px 37px rgba(0,0,0,0.35); /* gölge büyüdü */
+}
+.big-card .temp {
+  font-size: 72px; /* 48 → 72 */
+  font-weight: bold;
+  margin: 30px 0; /* 20 → 30 */
+}
+
+/* Sabit şehirler: 2x2 grid */
+.weather-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px; /* 30 → 45 */
+  width: 100%;
+  max-width: 900px; /* 600 → 900 */
+  justify-items: center;
+}
+
+/* Şehir kartları */
+.large-city-card {
+  background: #3b82f6;
+  padding: 45px; /* 30 → 45 */
+  border-radius: 21px; /* 14 → 21 */
+  text-align: center;
+  width: 360px; /* 240 → 360 */
+  height: 390px; /* 260 → 390 */
+  box-shadow: 0 9px 24px rgba(0,0,0,0.3); /* gölge büyüdü */
+  transition: transform 0.3s ease;
+}
+.large-city-card:hover {
+  transform: scale(1.05);
+}
+.large-city-card h3 {
+  margin: 12px 0; /* 8 → 12 */
+  font-size: 33px; /* 22 → 33 */
+}
+.large-city-card .temp {
+  font-size: 39px; /* 26 → 39 */
+  margin: 18px 0; /* 12 → 18 */
+}
+.large-city-card small {
+  font-size: 22px; /* 15 → 22 */
+}

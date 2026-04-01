@@ -1,0 +1,64 @@
+.todo-container {
+  max-width: 700px;    /* 2 kat geniş */
+  margin: auto;
+  padding: 50px;       /* daha büyük boşluk */
+  border-radius: 16px;
+  background: #f9f9f9;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  font-size: 32px;     /* genel yazı 2 kat büyük */
+}
+
+.add-box {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.add-box input {
+  flex: 1;
+  padding: 24px;          /* input yüksekliği büyüdü */
+  font-size: 32px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+.add-box button {
+  padding: 24px 36px;     /* buton daha büyük */
+  cursor: pointer;
+  font-size: 32px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  transition: background 0.3s ease;
+}
+.add-box button:hover {
+  background: #1e40af;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;       /* satır araları büyüdü */
+  border-bottom: 2px solid #ddd;
+  font-size: 32px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 40px;       /* çarpı işareti dev gibi oldu */
+  color: #e11d48;
+}

@@ -1,0 +1,46 @@
+<div class="bmi-wrap">
+  <h2>Vücut Kitle Endeksi (VKE) Hesaplama</h2>
+
+  <form (ngSubmit)="calculate($event)" class="bmi-form" novalidate>
+    <div class="row">
+      <label for="height">Boy (cm)</label>
+      <input
+        id="height"
+        type="number"
+        min="0"
+        step="0.1"
+        [(ngModel)]="heightCm"
+        name="height"
+        placeholder="örn: 170"
+        required
+      />
+    </div>
+
+    <div class="row">
+      <label for="weight">Kilo (kg)</label>
+      <input
+        id="weight"
+        type="number"
+        min="0"
+        step="0.1"
+        [(ngModel)]="weightKg"
+        name="weight"
+        placeholder="örn: 70"
+        required
+      />
+    </div>
+
+    <div class="actions">
+      <button type="submit" class="btn primary">Hesapla</button>
+      <button type="button" class="btn secondary" (click)="reset()">Temizle</button>
+    </div>
+  </form>
+
+  <div class="result" *ngIf="bmiValue !== null">
+    <div class="value">{{ bmiValue }}</div>
+    <div class="category">{{ category }}</div>
+    <p class="hint">VKE: {{ bmiValue }} — {{ category }}</p>
+  </div>
+
+  <p class="error" *ngIf="message">{{ message }}</p>
+</div>

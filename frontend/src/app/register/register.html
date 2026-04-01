@@ -1,0 +1,23 @@
+<div class="center">
+  <div class="card">
+    <!-- ✅ Yeni üst başlık -->
+    <h1 class="welcome-title">Uygulama Havuzuna Hoş Geldiniz</h1>
+
+    <h2>Kayıt Ol</h2>
+
+    <form (ngSubmit)="submit()">
+      <label for="username">Kullanıcı Adı</label>
+      <input id="username" type="text" [(ngModel)]="username" name="username" required />
+
+      <label for="password">Şifre</label>
+      <input id="password" type="password" [(ngModel)]="password" name="password" required />
+
+      <button type="submit" [disabled]="loading">Kayıt Ol</button>
+    </form>
+
+    <a routerLink="/login" class="link">Zaten hesabın var mı? Giriş yap</a>
+
+    <p class="error" *ngIf="error">{{ error }}</p>
+    <p class="success" *ngIf="success">{{ success }}</p>
+  </div>
+</div>

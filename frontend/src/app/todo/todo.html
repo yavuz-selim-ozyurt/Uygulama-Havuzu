@@ -1,0 +1,22 @@
+<div class="todo-container">
+  <h2>✅ Yapılacaklar Listesi</h2>
+
+  <!-- Yeni Todo Ekle -->
+  <div class="add-box">
+    <input [(ngModel)]="newTitle" placeholder="Yeni görev yaz..." />
+    <button (click)="addTodo()">➕ Ekle</button>
+  </div>
+
+  <!-- Todo Listesi -->
+  <ul>
+    <li *ngFor="let todo of todos.slice().reverse()">
+      <input
+        type="checkbox"
+        [checked]="todo.isDone"
+        (change)="toggleDone(todo)"
+      />
+      <span [class.done]="todo.isDone">{{ todo.title }}</span>
+      <button class="delete-btn" (click)="deleteTodo(todo.id)">❌</button>
+    </li>
+  </ul>
+</div>

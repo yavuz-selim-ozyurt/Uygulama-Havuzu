@@ -1,0 +1,102 @@
+/* Sayfa ortalama */
+.center {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px; /* 16px → 24px */
+  background: #e5e7eb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Kart görünümü */
+.card {
+  width: 100%;
+  max-width: 630px; /* 420px → 630px */
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  padding: 48px 36px; /* 32px 24px → büyütüldü */
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(0,0,0,.12);
+  text-align: center;
+}
+
+/* Hoş geldiniz başlığı */
+.welcome-title {
+  font-size: 30px; /* 20px → büyütüldü */
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+/* Alt başlık */
+h2 {
+  margin-top: 0;
+  font-size: 27px; /* 18px → büyütüldü */
+  margin-bottom: 24px;
+  color: #374151;
+}
+
+/* Label + input */
+label {
+  display: block;
+  margin: 18px 0 9px; /* büyütüldü */
+  font-weight: 600;
+  text-align: left;
+  color: #111827;
+  font-size: 18px; /* ekstra ekledim */
+}
+input {
+  width: 100%;
+  padding: 15px 18px; /* 10px 12px → büyütüldü */
+  font-size: 18px;    /* eklendi */
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  transition: border 0.2s;
+}
+input:focus {
+  border-color: #2563eb;
+}
+
+/* Buton */
+button {
+  margin-top: 30px; /* 20px → büyütüldü */
+  width: 100%;
+  padding: 18px; /* 12px → büyütüldü */
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  font-size: 22px; /* 15px → büyütüldü */
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+/* Link */
+.link {
+  display: block;
+  text-align: center;
+  margin-top: 20px; /* 14px → büyütüldü */
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+  font-size: 18px; /* eklendi */
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Hata mesajı */
+.error {
+  color: #b91c1c;
+  margin-top: 18px; /* 12px → büyütüldü */
+  font-size: 21px; /* 14px → büyütüldü */
+}

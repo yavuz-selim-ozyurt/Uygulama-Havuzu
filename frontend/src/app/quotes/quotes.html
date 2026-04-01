@@ -1,0 +1,17 @@
+<div class="quotes-container">
+  <button (click)="getQuote()">🎲 Rastgele Söz Getir</button>
+
+  <div *ngIf="quoteText" class="quote-card">
+    <p>"{{ quoteText }}"</p>
+    <small>— {{ quoteAuthor }}</small>
+
+    <!-- ✅ Twitter Paylaş Butonu -->
+    <a
+      [href]="twitterShareUrl()"
+      target="_blank"
+      class="twitter-share-btn"
+    >
+      🐦 Twitter'da Paylaş
+    </a>
+  </div>
+</div>

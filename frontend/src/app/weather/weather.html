@@ -1,0 +1,32 @@
+<div class="weather-container">
+
+  <!-- Sol taraf -->
+  <div class="weather-left">
+    <!-- 🔍 Arama kutusu üstte ortada -->
+    <div class="search-box">
+      <input [(ngModel)]="searchCity" placeholder="Şehir giriniz..." />
+      <button (click)="search()">Ara</button>
+    </div>
+
+    <!-- 📌 Aranan şehir büyük kart -->
+    <div *ngIf="searchedWeather" class="weather-card big-card">
+      <h2>{{ searchedWeather.city }}</h2>
+      <img *ngIf="searchedWeather.iconUrl" [src]="searchedWeather.iconUrl" alt="icon" />
+      <p class="temp">{{ searchedWeather.temp | number:'1.0-1' }}°C</p>
+      <small>{{ searchedWeather.description }}</small><br />
+      <small *ngIf="searchedWeather.sunrise">🌅 {{ searchedWeather.sunrise | date:'shortTime' }}</small>
+    </div>
+  </div>
+
+  <!-- Sağ taraf: sabit 4 şehir -->
+  <div class="weather-right">
+    <div *ngFor="let w of citiesWeather" class="weather-card large-city-card">
+      <h3>{{ w.city }}</h3>
+      <img *ngIf="w.iconUrl" [src]="w.iconUrl" alt="icon" />
+      <p class="temp">{{ w.temp | number:'1.0-1' }}°C</p>
+      <small>{{ w.description }}</small><br />
+      <small *ngIf="w.sunrise">🌅 {{ w.sunrise | date:'shortTime' }}</small>
+    </div>
+  </div>
+
+</div>
